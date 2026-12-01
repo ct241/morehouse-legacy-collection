@@ -33,7 +33,7 @@ window.KIOSK_PEOPLE = [
     "photoCredit": "nda5150 / Wikimedia Commons, CC BY-SA 2.0",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Bill_Campbell_2012.jpg",
     "filmFilename": "Bill Campbell.mp4",
-    "video": ""
+    "video": "https://drive.google.com/file/d/1BehYXWIejMemYDwueSwdkGpxe-or4SqT/view?usp=sharing"
   },
   {
     "id": "robert-michael-franklin",
