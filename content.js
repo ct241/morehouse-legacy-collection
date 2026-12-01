@@ -1,0 +1,178 @@
+/* MOREHOUSE LEGACY COLLECTION — edit here or use tools/EDIT_CONTENT.html.
+   Dr. F. DuBois Bowman now has a Google Drive video link. All other video entries await links.
+   For each person add video: "https://drive.google.com/file/d/FILE_ID/view" or "videos/filename.mp4".
+   Photo URLs may change and usage rights must be checked before public launch. */
+window.KIOSK_SETTINGS = {
+  "title": "The Legacy Collection",
+  "idleResetMinutes": 0
+};
+window.KIOSK_PEOPLE = [
+  {
+    "id": "f-dubois-bowman",
+    "name": "Dr. F. DuBois Bowman",
+    "title": "13th President of Morehouse College · Biostatistician",
+    "category": "Education",
+    "dates": "Morehouse College · President",
+    "description": "A Morehouse mathematics graduate and accomplished biostatistician, Dr. F. DuBois Bowman became the college’s 13th president in 2025. His work links mathematics, public health research, and academic leadership.",
+    "image": "https://morehouse.edu/hs-fs/hubfs/SPH-DeanBowman22%20low%20res.jpeg?name=SPH-DeanBowman22+low+res.jpeg&width=2400",
+    "imagePosition": "center 20%",
+    "photoCredit": "Morehouse College",
+    "photoSource": "https://morehouse.edu/leadership/president",
+    "filmFilename": "Dr F Dubois Bowman Video 11.29.26 .mov",
+    "video": "https://drive.google.com/file/d/1x3nBXiZzAaliM8gEUZKfzaXL5SaGR2zl/view?usp=sharing"
+  },
+  {
+    "id": "bill-campbell",
+    "name": "Bill Campbell",
+    "title": "Former Mayor of Atlanta · Civic Leader",
+    "category": "Civic Leadership",
+    "dates": "Atlanta mayor · 1994–2002",
+    "description": "Bill Campbell served as mayor of Atlanta from 1994 to 2002, including during the 1996 Olympic Games. His career in local government and civic leadership helped shape the city during a period of high-profile change.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Bill_Campbell_2012.jpg",
+    "imagePosition": "center 18%",
+    "photoCredit": "nda5150 / Wikimedia Commons, CC BY-SA 2.0",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Bill_Campbell_2012.jpg",
+    "filmFilename": "Bill Campbell.mp4",
+    "video": ""
+  },
+  {
+    "id": "robert-michael-franklin",
+    "name": "Dr. Robert Michael Franklin Jr.",
+    "title": "10th President of Morehouse College · Theologian",
+    "category": "Education",
+    "dates": "Morehouse president · 2007–2012",
+    "description": "Educator, author, and public theologian Dr. Robert Michael Franklin Jr. served as the 10th president of Morehouse College. His work spans religious ethics, moral leadership, education, and public service.",
+    "image": "https://jamesweldonjohnson.emory.edu/images/1by1-square/robert-franklin.png",
+    "imagePosition": "center 25%",
+    "photoCredit": "Emory University",
+    "photoSource": "https://jamesweldonjohnson.emory.edu/public-dialogues/index.html",
+    "filmFilename": "Dr. Robert Micheal Franklin Jr Video.mp4",
+    "video": ""
+  },
+  {
+    "id": "david-satcher",
+    "name": "Dr. David Satcher",
+    "title": "16th U.S. Surgeon General · Physician",
+    "category": "Public Health",
+    "dates": "U.S. Surgeon General · 1998–2002",
+    "description": "Dr. David Satcher is a physician and Morehouse College alumnus who served as the 16th Surgeon General of the United States and formerly led the CDC. He has advocated for public health, disease prevention, and health equity.",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/David_Satcher_official_photo_portrait.jpg",
+    "imagePosition": "center 16%",
+    "photoCredit": "U.S. government / Wikimedia Commons, public domain",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:David_Satcher_official_photo_portrait.jpg",
+    "filmFilename": "David Satcher Video .mp4",
+    "video": ""
+  },
+  {
+    "id": "david-vivian-jemison",
+    "name": "Rev. David Vivian Jemison",
+    "title": "Baptist Minister · Religious Leader",
+    "category": "Faith & Service",
+    "dates": "1875–1954",
+    "description": "Reverend David Vivian Jemison was a Baptist clergyman and religious leader associated with congregations in Alabama and Missouri. His ministry and work in church leadership connected faith, community institutions, and public life.",
+    "image": "assets/rev-david-vivian-jemison.jpg",
+    "imagePosition": "center 25%",
+    "photoCredit": "Family-shared portrait; attribution and usage permission to be confirmed",
+    "photoSource": "",
+    "filmFilename": "David Vivian Jemison Video",
+    "video": ""
+  },
+  {
+    "id": "john-silvanus-wilson",
+    "name": "Dr. John Silvanus Wilson Jr.",
+    "title": "11th President of Morehouse College · Educator",
+    "category": "Education",
+    "dates": "Morehouse president · 2013–2017",
+    "description": "Dr. John Silvanus Wilson Jr. served as the 11th president of Morehouse College. An alumnus and higher-education leader, he has also worked on national initiatives to strengthen historically Black colleges and universities.",
+    "image": "https://www.gpb.org/sites/default/files/styles/flexheight/public/news/images/body/2014/08/10/morehouse-john_silvanus_wilson_inauguration-021414_morehouse_college_h.jpg?itok=W5TtyMvV",
+    "imagePosition": "center 23%",
+    "photoCredit": "Georgia Public Broadcasting / Morehouse College",
+    "photoSource": "https://www.gpb.org/news/2014/03/10/new-morehouse-president-aims-for-stronger-college-more-successful-young-black-men",
+    "filmFilename": "John Silvanus Wilson Video",
+    "video": ""
+  },
+  {
+    "id": "barbara-king",
+    "name": "Bishop Dr. Barbara Lewis King",
+    "title": "Minister · Community Leader",
+    "category": "Faith & Service",
+    "dates": "1930–2020",
+    "description": "Bishop Dr. Barbara Lewis King founded Hillside Chapel and Truth Center in Atlanta and became an influential faith and community leader. Her ministry emphasized spiritual growth, inclusion, and service.",
+    "image": "assets/bishop-dr-barbara-lewis-king.webp",
+    "imagePosition": "center top",
+    "photoCredit": "User-provided image",
+    "photoSource": "Provided in chat by user",
+    "filmFilename": "Barbara King Video",
+    "video": ""
+  },
+  {
+    "id": "neil-degrasse-tyson",
+    "name": "Dr. Neil deGrasse Tyson",
+    "title": "Astrophysicist · Science Communicator",
+    "category": "Space & Science",
+    "dates": "Astrophysics · Public Science",
+    "description": "Dr. Neil deGrasse Tyson is an astrophysicist and science communicator known for explaining astronomy and the universe to broad audiences through lectures, books, and television.",
+    "image": "https://s.wsj.net/public/resources/images/BN-HF819_wolfe_12S_20150304112610.jpg",
+    "imagePosition": "center 23%",
+    "photoCredit": "The Wall Street Journal / portrait photographer",
+    "photoSource": "https://www.wsj.com/articles/neil-degrasse-tysons-latest-science-projects-1425678020",
+    "filmFilename": "Neil Degrasse Tyson Video .mov",
+    "video": ""
+  },
+  {
+    "id": "gladys-west",
+    "name": "Dr. Gladys West",
+    "title": "Mathematician · GPS Pioneer",
+    "category": "Space & Science",
+    "dates": "Mathematics · Satellite Geodesy",
+    "description": "Dr. Gladys West was a mathematician whose work modeling Earth’s shape helped lay important foundations for modern satellite navigation and GPS. Her contributions are an enduring example of mathematical innovation.",
+    "image": "https://epmgaa.media.clients.ellingtoncms.com/img/photos/2023/11/02/Gladys_B._West.jpg",
+    "imagePosition": "center 21%",
+    "photoCredit": "Richmond Free Press",
+    "photoSource": "https://richmondfreepress.com/news/2023/nov/02/putting-women-map/",
+    "filmFilename": "Gladys West Video .mp4",
+    "video": ""
+  },
+  {
+    "id": "walter-e-massey",
+    "name": "Dr. Walter E. Massey",
+    "title": "Physicist · Former Morehouse President",
+    "category": "Education",
+    "dates": "Morehouse president · 1995–2007",
+    "description": "Physicist and academic leader Dr. Walter E. Massey served as president of Morehouse College and later the School of the Art Institute of Chicago. He has championed science education, research, and institutional leadership.",
+    "image": "https://divisions-prod-assets.resources.caltech.edu/root/images/Massey_Walter-2025-Commencement-Speaker-V01-14.width-600.jpg",
+    "imagePosition": "center 22%",
+    "photoCredit": "Caltech",
+    "photoSource": "https://associates.caltech.edu/news/walter-massey-131st-commencement-address",
+    "filmFilename": "Walter E Massey_Video_Final_v1.1.mov",
+    "video": ""
+  },
+  {
+    "id": "kenneth-chenault",
+    "name": "Kenneth Chenault",
+    "title": "Business Executive · Former American Express CEO",
+    "category": "Business & Innovation",
+    "dates": "American Express · 2001–2018",
+    "description": "Kenneth Chenault is a business executive best known for leading American Express as chairman and chief executive officer. His career is recognized for corporate leadership and expanding opportunities in business.",
+    "image": "https://cdn.shopify.com/s/files/1/0135/0280/8123/articles/CRAIN_1024x1024.jpg?v=1542720917",
+    "imagePosition": "center 20%",
+    "photoCredit": "Because of Them We Can / photograph rights unverified",
+    "photoSource": "https://www.becauseofthemwecan.com/blogs/botwc-firsts/outgoing-american-express-ceo-kenneth-chenault-becomes-facebooks-first-black-board-member",
+    "filmFilename": "Kenneth Chenault_Video_Final.mov",
+    "video": ""
+  },
+  {
+    "id": "mae-c-jemison",
+    "name": "Dr. Mae C. Jemison",
+    "title": "Astronaut · Engineer · Physician",
+    "category": "Space & Science",
+    "dates": "First Black woman in space · 1992",
+    "description": "Dr. Mae C. Jemison is a physician, engineer, and former NASA astronaut. In 1992, she became the first Black woman to travel into space aboard the Space Shuttle Endeavour.",
+    "image": "https://blogs.bmj.com/medical-humanities/files/2021/02/Mae_Carol_Jemison-scaled.jpg",
+    "imagePosition": "center 23%",
+    "photoCredit": "NASA portrait / BMJ blog",
+    "photoSource": "https://blogs.bmj.com/medical-humanities/2021/02/12/black-history-month-features-mae-jemison/",
+    "filmFilename": "Mae C. Jemison_Video_Final.mov",
+    "video": ""
+  }
+];

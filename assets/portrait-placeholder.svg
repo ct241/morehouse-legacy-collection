@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-label="Portrait placeholder">
+ <defs><linearGradient id="g" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#360014"/><stop offset="1" stop-color="#9e3454"/></linearGradient><radialGradient id="h"><stop stop-color="#ffffff" stop-opacity=".18"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient></defs>
+ <rect width="720" height="900" fill="url(#g)"/><circle cx="520" cy="220" r="340" fill="url(#h)"/>
+ <g fill="#eecdd6" opacity=".68"><circle cx="360" cy="333" r="125"/><path d="M108 860c10-208 95-340 252-340s242 132 252 340z"/></g>
+ <path d="M60 64h125M60 64v120M660 836H535M660 836V716" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="5"/>
+ <text x="360" y="816" fill="#fff" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" letter-spacing="5">ADD SUBJECT PHOTO</text>
+</svg>

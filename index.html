@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#840028">
+  <meta name="description" content="Explore the lives and legacies of influential educators, scholars and civic leaders through short films.">
+  <title>The Legacy Collection | Leadership & Legacy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#collection">Skip to the collection</a>
+  <div class="site-shell" id="top">
+    <header class="topbar">
+      <a href="#top" class="wordmark" aria-label="The Legacy Collection — Home">
+        <img class="college-logo" src="assets/morehouse-college-logo.png" alt="Morehouse College" width="228" height="63">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="wordmark-text"><strong>THE LEGACY</strong><small>COLLECTION</small></span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#collection">Explore the stories</a>
+        <span class="nav-pill"><span class="live-dot"></span> INTERACTIVE EXHIBIT</span>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-grain" aria-hidden="true"></div>
+        <div class="hero-lines" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> AN INTERACTIVE PORTRAIT EXHIBIT</div>
+          <h1 id="hero-heading">Stories of leadership.<br><em>Legacies of impact.</em></h1>
+          <p>Meet remarkable people whose work shaped education, science, health, business, and civic life. Touch a portrait to discover their story and watch a short film.</p>
+          <div class="hero-actions">
+            <a class="primary-cta" href="#collection">Explore the collection <span aria-hidden="true">↗</span></a>
+            <div class="hero-hint"><span class="gesture-icon" aria-hidden="true">↕</span> Scroll to discover</div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-circle circle-one"></div>
+          <div class="hero-circle circle-two"></div>
+          <div class="hero-portrait-wrap">
+            <img id="hero-photo" src="assets/portrait-placeholder.svg" alt="" onerror="this.src='assets/portrait-placeholder.svg'">
+          </div>
+          <div class="vertical-label">VOICES OF LEADERSHIP <span>•</span> 001—012</div>
+          <div class="hero-person-name" id="hero-person-name">Featured story</div>
+        </div>
+        <div class="hero-bottom">
+          <span>TWELVE VOICES. TWELVE STORIES. ENDURING IMPACT.</span>
+          <span class="hero-bottom-right">SCROLL <span aria-hidden="true">↓</span></span>
+        </div>
+      </section>
+
+      <section id="collection" class="collection-section" aria-labelledby="collection-heading">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span> PORTRAITS OF IMPACT <span class="index-badge" id="count-badge">12 STORIES</span></div>
+            <h2 id="collection-heading">Meet the <em>visionaries.</em></h2>
+            <p>Tap a portrait to read their story and open the accompanying short film.</p>
+          </div>
+          <div class="section-ornament" aria-hidden="true"><span>✦</span></div>
+        </div>
+
+        <div class="controls">
+          <div id="filters" class="filters" role="group" aria-label="Filter stories by category"></div>
+          <label class="searchbox">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 5 5"></path></svg>
+            <span class="sr-only">Search biographies</span>
+            <input id="search-input" type="search" placeholder="Search names or topics…" autocomplete="off">
+          </label>
+        </div>
+
+        <div class="people-list" id="people-list" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>No stories match your search. Try a different name or category.</p>
+      </section>
+
+      <section class="closing" aria-label="Invitation to explore">
+        <div class="closing-star" aria-hidden="true">✳</div>
+        <span class="eyebrow eyebrow-light">EVERY PORTRAIT HAS A STORY</span>
+        <h2>Be curious.<br><em>Keep discovering.</em></h2>
+        <a href="#collection" class="closing-link">Return to the collection <span aria-hidden="true">↑</span></a>
+      </section>
+    </main>
+    <footer class="footer">
+      <span>MOREHOUSE COLLEGE <span class="footer-separator">/</span> MOREHOUSE COLLEGE · THE LEGACY COLLECTION</span>
+      <span>DESIGNED TO EXPLORE BY TOUCH</span>
+    </footer>
+  </div>
+
+  <div class="modal" id="film-modal" role="dialog" aria-modal="true" aria-labelledby="modal-name" hidden>
+    <div class="modal-scrim" data-close-modal="true"></div>
+    <div class="modal-panel">
+      <div class="modal-top">
+        <div class="modal-ident">
+          <span class="modal-eyebrow">NOW EXPLORING <span aria-hidden="true">/</span> SHORT FILM</span>
+          <h2 id="modal-name">Film title</h2>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close film">Close <span aria-hidden="true">×</span></button>
+      </div>
+      <div class="video-stage" id="video-stage"></div>
+      <div class="modal-footer"><p id="modal-description"></p><div class="modal-footer-actions"><a id="open-video-direct" class="direct-video-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Open video directly ↗</a><span>MOREHOUSE COLLEGE · THE LEGACY COLLECTION</span></div></div>
+    </div>
+  </div>
+</body>
+</html>
