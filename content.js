@@ -47,7 +47,7 @@ window.KIOSK_PEOPLE = [
     "photoCredit": "Emory University",
     "photoSource": "https://jamesweldonjohnson.emory.edu/public-dialogues/index.html",
     "filmFilename": "Dr. Robert Micheal Franklin Jr Video.mp4",
-    "video": ""
+    "video": "https://drive.google.com/file/d/1O7Zwjw-DbYGscZ1DoUcq8Ns3g6sQAzc6/view?usp=sharing"
   },
   {
     "id": "david-satcher",
@@ -61,7 +61,7 @@ window.KIOSK_PEOPLE = [
     "photoCredit": "U.S. government / Wikimedia Commons, public domain",
     "photoSource": "https://commons.wikimedia.org/wiki/File:David_Satcher_official_photo_portrait.jpg",
     "filmFilename": "David Satcher Video .mp4",
-    "video": ""
+    "video": "https://drive.google.com/file/d/1QuuOkCTsKw8lQQnqlekpGyw7F7RTXTZ4/view?usp=sharing"
   },
   {
     "id": "david-vivian-jemison",
@@ -75,7 +75,7 @@ window.KIOSK_PEOPLE = [
     "photoCredit": "Family-shared portrait; attribution and usage permission to be confirmed",
     "photoSource": "",
     "filmFilename": "David Vivian Jemison Video",
-    "video": ""
+    "video": "https://drive.google.com/file/d/12LiSdtqryzZ3zZamEpNOIoch_hAByx6k/view?usp=sharing"
   },
   {
     "id": "john-silvanus-wilson",
@@ -89,7 +89,7 @@ window.KIOSK_PEOPLE = [
     "photoCredit": "Georgia Public Broadcasting / Morehouse College",
     "photoSource": "https://www.gpb.org/news/2014/03/10/new-morehouse-president-aims-for-stronger-college-more-successful-young-black-men",
     "filmFilename": "John Silvanus Wilson Video",
-    "video": ""
+    "video": "https://drive.google.com/file/d/1kBKPHX8rCNe2ebcU6cKtosqPxlARi7a6/view?usp=sharing"
   },
   {
     "id": "barbara-king",
@@ -103,7 +103,7 @@ window.KIOSK_PEOPLE = [
     "photoCredit": "User-provided image",
     "photoSource": "Provided in chat by user",
     "filmFilename": "Barbara King Video",
-    "video": ""
+    "video": "https://drive.google.com/file/d/1cGUMg2Vt3Jo9SeqPsUpXu1OJehZCh7Tc/view?usp=sharing"
   },
   {
     "id": "neil-degrasse-tyson",
@@ -117,7 +117,7 @@ window.KIOSK_PEOPLE = [
     "photoCredit": "The Wall Street Journal / portrait photographer",
     "photoSource": "https://www.wsj.com/articles/neil-degrasse-tysons-latest-science-projects-1425678020",
     "filmFilename": "Neil Degrasse Tyson Video .mov",
-    "video": ""
+    "video": "https://drive.google.com/file/d/1K1jVsBSMll9x7jJg_Rg1MUUBQdEpXOvT/view?usp=sharing"
   },
   {
     "id": "gladys-west",
@@ -131,7 +131,7 @@ window.KIOSK_PEOPLE = [
     "photoCredit": "Richmond Free Press",
     "photoSource": "https://richmondfreepress.com/news/2023/nov/02/putting-women-map/",
     "filmFilename": "Gladys West Video .mp4",
-    "video": ""
+    "video": "https://drive.google.com/file/d/190N2WWmq2z4mE4ve6_ZRM2JuZzE7XMhk/view?usp=sharing"
   },
   {
     "id": "walter-e-massey",
@@ -145,7 +145,7 @@ window.KIOSK_PEOPLE = [
     "photoCredit": "Caltech",
     "photoSource": "https://associates.caltech.edu/news/walter-massey-131st-commencement-address",
     "filmFilename": "Walter E Massey_Video_Final_v1.1.mov",
-    "video": ""
+    "video": "https://drive.google.com/file/d/1tYdqiq4Q9kmgd8hWn8Lps046jD0qzMBb/view?usp=sharing"
   },
   {
     "id": "kenneth-chenault",
@@ -159,7 +159,7 @@ window.KIOSK_PEOPLE = [
     "photoCredit": "Because of Them We Can / photograph rights unverified",
     "photoSource": "https://www.becauseofthemwecan.com/blogs/botwc-firsts/outgoing-american-express-ceo-kenneth-chenault-becomes-facebooks-first-black-board-member",
     "filmFilename": "Kenneth Chenault_Video_Final.mov",
-    "video": ""
+    "video": "https://drive.google.com/file/d/1NOj-3PnX_i7eaM0-NNX6nIDPP_mYc1ma/view?usp=sharing"
   },
   {
     "id": "mae-c-jemison",
@@ -173,6 +173,6 @@ window.KIOSK_PEOPLE = [
     "photoCredit": "NASA portrait / BMJ blog",
     "photoSource": "https://blogs.bmj.com/medical-humanities/2021/02/12/black-history-month-features-mae-jemison/",
     "filmFilename": "Mae C. Jemison_Video_Final.mov",
-    "video": ""
+    "video": "https://drive.google.com/file/d/1MEncpptcZ2AUgfa82snWzMsdDfiYoDYH/view?usp=sharing"
   }
 ];
