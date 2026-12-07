@@ -9,7 +9,7 @@ window.KIOSK_SETTINGS = {
 window.KIOSK_PEOPLE = [
   {
     "id": "f-dubois-bowman",
-    "name": "Dr. F. DuBois Bowman",
+    "name": "Dr. F. DuBois Bowman (youtube video)",
     "title": "13th President of Morehouse College · Biostatistician",
     "category": "Education",
     "dates": "Morehouse College · President",
@@ -19,10 +19,10 @@ window.KIOSK_PEOPLE = [
     "photoCredit": "Morehouse College",
     "photoSource": "https://morehouse.edu/leadership/president",
     "filmFilename": "Dr F Dubois Bowman Video 11.29.26 .mov",
-    "video": "https://drive.google.com/file/d/1x3nBXiZzAaliM8gEUZKfzaXL5SaGR2zl/view?usp=sharing"
+    "video": "https://youtu.be/FKFhUhWSHN8"
   },
   {
-    "id": "bill-campbell",
+    "id": "bill-campbell (Vimeo)",
     "name": "Bill Campbell",
     "title": "Former Mayor of Atlanta · Civic Leader",
     "category": "Civic Leadership",
@@ -33,7 +33,7 @@ window.KIOSK_PEOPLE = [
     "photoCredit": "nda5150 / Wikimedia Commons, CC BY-SA 2.0",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Bill_Campbell_2012.jpg",
     "filmFilename": "Bill Campbell.mp4",
-    "video": "https://drive.google.com/file/d/1BehYXWIejMemYDwueSwdkGpxe-or4SqT/view?usp=sharing"
+    "video": "https://vimeo.com/1253382568/ea0b9506fc?share=copy&fl=sv&fe=ci"
   },
   {
     "id": "robert-michael-franklin",
