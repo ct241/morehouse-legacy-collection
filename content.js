@@ -22,8 +22,8 @@ window.KIOSK_PEOPLE = [
     "video": "https://youtu.be/FKFhUhWSHN8"
   },
   {
-    "id": "bill-campbell (Vimeo)",
-    "name": "Bill Campbell",
+    "id": "bill-campbell",
+    "name": "Bill Campbell (Vimeo)",
     "title": "Former Mayor of Atlanta · Civic Leader",
     "category": "Civic Leadership",
     "dates": "Atlanta mayor · 1994–2002",
